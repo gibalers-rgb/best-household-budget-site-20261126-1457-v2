@@ -1,8 +1,8 @@
 # DompetKeluarga — Anggaran Rumah Tangga
 
 [![Make the best household budget site](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/competitions/best-household-budget-site-20261126-1457)
-[![Rank](https://make.fun/badge/best-household-budget-site-20261126-1457/gibalers-rgb/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/competitions/best-household-budget-site-20261126-1457)
-[![Reward](https://make.fun/badge/best-household-budget-site-20261126-1457/gibalers-rgb/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/competitions/best-household-budget-site-20261126-1457)
+[![Rank](https://make.fun/badge/best-household-budget-site-20261126-1457/gibalers-rgb/best-household-budget-site-20261126-1457-v2/rank.svg)](https://make.fun/competitions/best-household-budget-site-20261126-1457)
+[![Reward](https://make.fun/badge/best-household-budget-site-20261126-1457/gibalers-rgb/best-household-budget-site-20261126-1457-v2/reward.svg)](https://make.fun/competitions/best-household-budget-site-20261126-1457)
 
 Situs anggaran rumah tangga yang berjalan sepenuhnya offline dari berkas statis:
 tanpa akun, tanpa server, tanpa request jaringan. Semua data tersimpan di
